@@ -1,5 +1,5 @@
 {
-  "app_enabled": false,
+  "app_enabled": true,
   "setoneverify_version": "1.4",
   "message": "Contact admin for update"
 }
